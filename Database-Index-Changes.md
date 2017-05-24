@@ -1,27 +1,27 @@
 **Added Indexes**
 
-|name| Table  | Additional Indexe Columns |
+|Table  | name| Additional Indexe Columns |
 | ------------- | ------------- | ------------- |
-|enabled_2| entities  | 1. enabled  |
+| entities |enabled_2 | 1. enabled  |
 ||  | 2. subtype  |
 ||  | 3. site_guid  |
 ||  | 4. type  |
 ||||
-|sort| entities  | 1. type  |
+| entities |sort | 1. type  |
 ||  | 2. site_guid  |
 ||  | 3. enabled  |
 ||  | 4. guid  |
 ||||
-|type_2| entities  | 1. type  |
+| entities |type_2 | 1. type  |
 ||  | 2. subtype  |
 ||  | 3. site_guid  |
 ||||
-|type_3| entities  | 1. type  |
+| entities |type_3 | 1. type  |
 ||  | 2. enabled  |
 ||  | 3. site_guid  |
 
 **Removed Indexes**
 
-|name| Table  | Additional Indexe Columns |
+| Table |name | Additional Indexe Columns |
 | ------------- | ------------- | ------------- |
-|access_id| entities  | 1. access_id  |
+| entities |access_id | 1. access_id  |
