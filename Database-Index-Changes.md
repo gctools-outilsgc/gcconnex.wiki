@@ -32,8 +32,17 @@
 | metadata | metapairs_plus | 1. entity_guid |
 ||  | 2. name_id |
 ||  | 3. value_id  |
-
-
+||||
+| objects_entity | fulltext_title | 1. title|
+|| (fulltext) |  |
+||||
+| objects_entity | title_2 | 1. title|
+|| (BTREE) | |
+||||
+| river | obj_tar_ena_post | 1. object_guid |
+||  | 2. target_guid  |
+||  | 3. enabled  |
+||  | 4. posted |
 
 **Removed Indexes**
 
