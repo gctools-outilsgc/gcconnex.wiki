@@ -19,6 +19,21 @@
 | entities |type_3 | 1. type  |
 ||  | 2. enabled  |
 ||  | 3. site_guid  |
+||||
+| entities | type_enabled | 1. type  |
+|| Redundant? | 2. enabled  |
+||||
+| entities | type_site_guid | 1. type  |
+||  | 2. site_guid |
+||||
+| metadata | metapairs | 1. value_id|
+||  | 2. name_id |
+||||
+| metadata | metapairs_plus | 1. entity_guid |
+||  | 2. name_id |
+||  | 3. value_id  |
+
+
 
 **Removed Indexes**
 
