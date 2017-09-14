@@ -48,4 +48,5 @@
 
 | Table |name | Additional Indexe Columns |
 | ------------- | ------------- | ------------- |
-| entities |access_id | 1. access_id  |
+| entities | access_id | 1. access_id  |
+| metadata | value_id | 1. value_id  |
