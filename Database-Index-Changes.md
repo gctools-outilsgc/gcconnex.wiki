@@ -21,7 +21,7 @@
 ||  | 3. site_guid  |
 ||||
 | entities | type_enabled | 1. type  |
-|| Redundant? **REMOVE** | 2. enabled  |
+|| Redundant? **REMOVED** | 2. enabled  |
 ||||
 | entities | type_site_guid | 1. type  |
 ||  | 2. site_guid |
@@ -49,9 +49,8 @@
 | Table |name | Additional Indexe Columns |
 | ------------- | ------------- | ------------- |
 | entities | access_id | 1. access_id  |
-||||
-| metadata | value_id | 1. value_id  |
-||||
-| metadata | entity_guid | 1. entity_guid  |
 | entities | type | 1. type  |
 | entities | enabled | 1. enabled  |
+||||
+| metadata | value_id | 1. value_id  |
+| metadata | entity_guid | 1. entity_guid  |
