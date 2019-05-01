@@ -33,6 +33,9 @@
 ||  | 2. name_id |
 ||  | 3. value_id  |
 ||||
+| metadata | name_access | 1. name_id |
+||  | 2. access_id  |
+||||
 | objects_entity | fulltext_title | 1. title|
 || (fulltext) |  |
 ||||
@@ -54,3 +57,4 @@
 ||||
 | metadata | value_id | 1. value_id  |
 | metadata | entity_guid | 1. entity_guid  |
+| metadata | access_id | 1. access_id  |
